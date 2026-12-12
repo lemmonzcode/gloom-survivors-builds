@@ -13,5 +13,10 @@
     "title": "Prototype 0.2.0: The Lanternwarden",
     "date": "2026-12-12",
     "body": "- Our first class, the Lanternwarden, with 12 flame and soul spells\n- Every spell changes shape at levels 3, 5 and 7\n- An 18-talent tree in Flame, Soul and Warden branches, bought with Gloom Shards (shards from the old shop are refunded)\n- A new UI: main menu with an animated logo, HUD, level-up cards, pause screen and a game over summary\n- Bloom, hit flashes and screen shake"
+  },
+  {
+    "title": "Prototype 0.3.0: the hub, sound and difficulty",
+    "date": "2026-12-12",
+    "body": "- A new hub to start each night from, with your class, news, the nights and difficulty\n- Four difficulty levels, from Dusk to the Witching Hour, with up to three times the shards\n- Sound effects and ambient night music, with on/off toggles\n- Floating damage numbers\n- New gothic lettering throughout the UI"
   }
 ]
