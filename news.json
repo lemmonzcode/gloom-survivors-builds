@@ -1,0 +1,12 @@
+[
+  {
+    "title": "GloomTown Games opens its doors",
+    "date": "2026-12-12",
+    "body": "Work has begun on Gloom Survivors: a dark, lantern-lit isometric horde survival game. The first prototype has a playable night with ghouls, wraiths, brutes and the Gravewarden boss."
+  },
+  {
+    "title": "Prototype 0.1.0",
+    "date": "2026-12-12",
+    "body": "- Isometric camera and WASD/gamepad movement\n- Auto-firing Grave Bolts and the Lantern Aura\n- Soul gems, level-ups with 10 upgrades\n- Bosses at 5, 10 and 15 minutes\n- Gloom Shards and permanent upgrades between runs"
+  }
+]
