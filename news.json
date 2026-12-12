@@ -18,5 +18,10 @@
     "title": "Prototype 0.3.0: the hub, sound and difficulty",
     "date": "2026-12-12",
     "body": "- A new hub to start each night from, with your class, news, the nights and difficulty\n- Four difficulty levels, from Dusk to the Witching Hour, with up to three times the shards\n- Sound effects and ambient night music, with on/off toggles\n- Floating damage numbers\n- New gothic lettering throughout the UI"
+  },
+  {
+    "title": "Prototype 0.4.0: GloomTown Square and the horde",
+    "date": "2026-12-12",
+    "body": "- GloomTown Square is built: crooked houses, a bell tower, the graveyard, the gallows, the well and the Lantern Market\n- Buildings are solid, and houses fade when they hide you\n- Low fog drifts over the cobbles\n- The horde has real animated bodies: hunched ghouls, hovering wraiths, brutes with cleavers and the Gravewarden with his shovel and lantern"
   }
 ]
