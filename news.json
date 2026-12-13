@@ -23,5 +23,10 @@
     "title": "Prototype 0.4.0: GloomTown Square and the horde",
     "date": "2026-12-12",
     "body": "- GloomTown Square is built: crooked houses, a bell tower, the graveyard, the gallows, the well and the Lantern Market\n- Buildings are solid, and houses fade when they hide you\n- Low fog drifts over the cobbles\n- The horde has real animated bodies: hunched ghouls, hovering wraiths, brutes with cleavers and the Gravewarden with his shovel and lantern"
+  },
+  {
+    "title": "Prototype 0.5.0: three classes, five nights, gear and loot",
+    "date": "2026-12-13",
+    "body": "- Three new classes: the Gravedigger, the Plague Doctor and the Hexwitch, each with 8 spells and its own talent tree\n- Five new nights, each with its own horde and boss: the Hollow Cemetery, Drowned Docks, Ashen Cathedral, Witchwood and the Bell Tower\n- Gear and loot: drops at the end of every run, six rarities, relic powers and class sets that transform your spells\n- A character sheet with your stash, comparisons and salvage\n- Art pass: new monster bodies, soft fog, brighter nights and detailed ground"
   }
 ]
