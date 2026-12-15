@@ -28,5 +28,20 @@
     "title": "Prototype 0.5.0: three classes, five nights, gear and loot",
     "date": "2026-12-13",
     "body": "- Three new classes: the Gravedigger, the Plague Doctor and the Hexwitch, each with 8 spells and its own talent tree\n- Five new nights, each with its own horde and boss: the Hollow Cemetery, Drowned Docks, Ashen Cathedral, Witchwood and the Bell Tower\n- Gear and loot: drops at the end of every run, six rarities, relic powers and class sets that transform your spells\n- A character sheet with your stash, comparisons and salvage\n- Art pass: new monster bodies, soft fog, brighter nights and detailed ground"
+  },
+  {
+    "title": "Beta 0.6.0 and 0.7.0: bodies, blood and real spells",
+    "date": "2026-12-13",
+    "body": "- Every class is its own skeleton, and GloomTown Square has fallen into the inferno\n- Blood orbs heal\n- Spells look real now, with new painted icons\n- Soul shard gems, ghosts that glow, and a new forged HUD with a boss countdown"
+  },
+  {
+    "title": "Beta 0.8: accounts and the Last Lantern",
+    "date": "2026-12-14",
+    "body": "- Accounts: sign in and your progress is saved online, so it follows you to any PC\n- A new hub, with your account and the nights side by side\n- The Last Lantern: every night rebuilt with new props, lamp light and a new lantern UI\n- The Lanternwarden stands alone for now, hooded and carrying a lantern, with a deeper talent tree. Shards spent on the other classes were refunded\n- Ghosts face you as they come, and levels arrive quicker"
+  },
+  {
+    "title": "Beta 0.9.0: the Plague Doctor",
+    "date": "2026-12-14",
+    "body": "- A second class: the Plague Doctor, with a beak mask and a smoking censer\n- Twelve new spells in two schools, Plague and Alchemy, from the Fumigator and Leper's Bell to Aqua Regia and the Galvanic Rod\n- A 27-talent tree of its own, and twelve evolutions\n- Choose your class from the hub"
   }
 ]
