@@ -43,5 +43,10 @@
     "title": "Beta 0.9.0: the Plague Doctor",
     "date": "2026-12-14",
     "body": "- A second class: the Plague Doctor, with a beak mask and a smoking censer\n- Twelve new spells in two schools, Plague and Alchemy, from the Fumigator and Leper's Bell to Aqua Regia and the Galvanic Rod\n- A 27-talent tree of its own, and twelve evolutions\n- Choose your class from the hub"
+  },
+  {
+    "title": "Beta 0.9.1: spells remade",
+    "date": "2026-12-15",
+    "body": "- Every spell remade to look like dark fantasy rather than lasers: smoke, embers and steel\n- Clay homunculi and a copper galvanic rod\n- Brighter spell icons\n- Your chosen class is remembered properly"
   }
 ]
